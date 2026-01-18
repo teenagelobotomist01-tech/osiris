@@ -33,3 +33,7 @@
 # Ignore key files for decrypting credentials and more.
 /config/*.key
 
+# SQLite temp files
+*.sqlite3-shm
+*.sqlite3-wal
+
