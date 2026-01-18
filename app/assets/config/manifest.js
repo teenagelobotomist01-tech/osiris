@@ -1,4 +1,4 @@
-//= link application.css
+//= link application.scss
 //= link application.js
 //= link_tree ../../javascript/controllers .js
 //= link_tree ../images
