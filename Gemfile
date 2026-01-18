@@ -4,9 +4,12 @@ source "https://rubygems.org"
 gem "rails", "~> 8.1.2"
 gem "sqlite3", "~> 2.1"
 gem "devise"
+gem "activeadmin"
+gem "sassc-rails"
+gem "sprockets-rails"
 
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
-gem "propshaft"
+#gem "propshaft"
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]

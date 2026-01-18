@@ -1,0 +1,2 @@
+// placeholder for Stimulus controllers
+
