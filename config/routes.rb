@@ -1,7 +1,9 @@
 Rails.application.routes.draw do
+  get "profiles/show"
   devise_for :admin_users, ActiveAdmin::Devise.config
   ActiveAdmin.routes(self)
   devise_for :users
+  resource :profile, only: [:show]
   get "pages/homepage"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

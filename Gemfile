@@ -7,6 +7,8 @@ gem "devise"
 gem "activeadmin"
 gem "sassc-rails"
 gem "sprockets-rails"
+gem "usage_credits", git: "https://github.com/rameerez/usage_credits.git"
+
 
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 #gem "propshaft"
