@@ -36,4 +36,3 @@
 # SQLite temp files
 *.sqlite3-shm
 *.sqlite3-wal
-
